@@ -1,0 +1,15 @@
+<!--
+  Pegar estas claves dentro del <dict> principal de ios/Runner/Info.plist.
+  Sin la descripción (UsageDescription) iOS cierra la app al pedir el permiso.
+-->
+<key>NSCameraUsageDescription</key>
+<string>Usamos la cámara solo para escanear el código QR con el folio del reporte.</string>
+
+<key>NSLocationWhenInUseUsageDescription</key>
+<string>Usamos tu ubicación al crear un reporte para registrar dónde ocurrió la incidencia.</string>
+
+<key>NSMicrophoneUsageDescription</key>
+<string>Usamos el micrófono para dictar las observaciones del reporte.</string>
+
+<key>NSSpeechRecognitionUsageDescription</key>
+<string>Convertimos tu voz a texto para llenar las observaciones del reporte.</string>
